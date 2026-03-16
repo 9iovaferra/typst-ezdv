@@ -1,0 +1,9 @@
+[package]
+name = "ezdv"
+version = "0.1.0"
+compiler = "0.14.0"
+entrypoint = "ezdv.typ"
+authors = ["Giovanni Ferrari"]
+license = "MIT"
+description = "Display derivatives with a simple, intuitive syntax"
+exclude = ["*.pdf", "*.py"]
